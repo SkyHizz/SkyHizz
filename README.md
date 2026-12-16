@@ -1,6 +1,6 @@
 ## Hallo World! I'm Hizkia 👋
 
-![Banner](/img/github-header-banner.png)
+![Banner](/img/pixel-header-banner.png)
 
 ### Socials:
 
