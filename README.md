@@ -27,6 +27,20 @@
 
 ###
 
+<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
+
+###
+
+<p data-importer="text" align="left">My name is ... and I'm a ..., from ....</p>
+
+###
+
+<h2 data-importer="text" align="left">About me</h2>
+
+###
+
+<p data-importer="text" align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
+
 ###
 
 <h2 data-importer="text" align="left">I code with</h2>
